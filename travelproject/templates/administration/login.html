@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: burlywood;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+    .login{
+        width: 300px;
+        margin: 100px auto;
+        padding: 25px;
+        background-color: aliceblue;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px black;
+    }
+    input{
+        width: 90%;
+        padding: 10px;
+        margin: 10px;
+    }
+    button{
+        width: 95%;
+        padding: 10px;
+        background-color: cadetblue;
+        color: aliceblue;
+        border: none;
+
+        
+    }
+    .cancel{
+        width: 95%;
+        padding: 10px;
+        background-color: brown;
+        border: none;
+    }
+</style>
+<body>
+    <div class="login">
+    <h1>LOGIN</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="">username</label>
+        <input type="" name="username">
+        <label for="">password</label>
+        <input type="text" name="password">
+        <button>LOGIN</button>
+        <button class="cancel">cancel</button>
+    </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="/addhotel"><button>add</button></a>
+    <table border="1">
+<tr>
+    
+    <th>destination</th>
+    <th>Name</th>
+    <th>latitude</th>
+    <th>longitude</th>
+    <th>image </th>
+    <th>rating</th>
+    <th>budget</th>
+    <th>action</th>
+
+</tr>
+{% for i in hotel %}
+<tr>
+    <td>{{i.name}}</td>
+    <td>{{i.latitude}}</td>
+    <td>{{i.longitude}}</td>
+    <td>
+        <a href="{{i.fileimages.url}}" target="_blank">view</a>
+ 
+</td>
+    <td>{{i.rating}}</td>
+    <td>{{i.budget}}</td>
+    <td><button>accept</button><button>reject</button></td>
+
+</tr>
+{% endfor %}
+</body>
+</html>

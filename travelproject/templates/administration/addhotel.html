@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hotel</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}   
+        <label for="">Name</label>
+        <input type="text" name="name"><br>
+        <label for="">Latitude</label>
+        <input type="text" name="latitude"><br>
+        <label for="">Longitude</label>`
+        <input type="text" name="longitude"><br>
+        <label for="">image</label>
+        <input type="file" name="fileimages"><br>
+        <label for="">rating</label>
+        <input type="text" name="rating"><br>
+        <label for="">budget</label>
+        <input type="text" name="budget"><br>
+        <button>SUBMIT</button>
+        
+    </form>
+</body>
+</html>

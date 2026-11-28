@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+<tr>
+    <th>review</th>
+    <th>destination</th>
+    
+
+</tr>
+{% for i in review %}
+<tr>
+    <td>{{i.USER.Name}}</td>
+    <td>{{i.review}}</td>
+    <td>{{i.destination}}</td>
+    <td><button>submit</button></td>
+
+</tr>
+{% endfor %}
+
+</body>
+</html>

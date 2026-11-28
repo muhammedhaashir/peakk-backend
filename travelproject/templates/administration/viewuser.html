@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+<tr>
+    <th>Name</th>
+    <th>gender</th>
+    <th>address</th>
+    <th>email</th>
+    <th>contact</th>
+  
+
+</tr>
+{% for i in user %}
+<tr>
+    <td>{{i.Name}}</td>
+    <td>{{i.gender}}</td>
+    <td>{{i.address}}</td>
+    <td>{{i.email}}</td>
+    <td>{{i.contact}}</td>
+    <td><button>accept</button><button>reject</button></td>
+
+</tr>
+{% endfor %}
+</body>
+</html>

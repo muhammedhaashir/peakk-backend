@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+<tr><th>destination</th>
+    <th>user</th>
+    <th>date</th>
+    <th>no.of person</th>
+    <th>status</th>
+    <th>paymentmethod</th>
+    <th>payment</th>
+    <th>amount</th>
+
+</tr>
+    {% for i in booking %}
+<tr>
+    <td>{{i.DESTINATION.name}}</td>
+    <td>{{i.USER.Name}}</td>
+    <td>{{i.date}}</td>
+    <td>{{i.numberofperson}}</td>
+    <td>{{i.status}}</td>
+    <td>{{i.paymentmethod}}</td>
+    <td>{{i.payment}}</td>
+    <td>{{i.amount}}</td>
+   <td> <a href="/deletebooking/{{i.id}}"><button>delete</button></a></td>
+
+
+</tr>
+{% endfor %}
+
+</body>
+</html>
