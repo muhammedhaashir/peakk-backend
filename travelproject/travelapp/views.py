@@ -5,6 +5,9 @@ from django.http import HttpResponse
 from django.shortcuts import redirect, render
 from django.views import View
 
+from travelapp.serilalsers import *
+from rest_framework.views import APIView
+
 from .form import *
 
 from .models import *
@@ -174,8 +177,18 @@ class deleteevent(View):
     
       
 
+####################################Api#############################
 
 
+class register(APIView):
+    def post(self,request):
+        user_serial=usertableserilalsers(data=request.data)
+        login_serial=logintableserilalsers(data=request.data)
+        data_valid=user_serial.is_valid()
+        login_valid=login_serial.is_valid()
+        if data_valid and login_valid:
+            login_profile=login_serial.save(type='user')
+            user_serial.save()
 
 
     

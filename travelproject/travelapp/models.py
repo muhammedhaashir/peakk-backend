@@ -37,6 +37,7 @@ class tourismtable(models.Model):
     budget=models.IntegerField(null=True,blank=True)
 
 class usertable(models.Model):
+    loginid=models.ForeignKey(logintable,on_delete=models.CASCADE,null=True,blank=True)
     Name=models.CharField(max_length=100,null=True,blank=True)
     gender=models.CharField(max_length=500,null=True,blank=True)
     address=models.CharField(max_length=500,null=True,blank=True)
